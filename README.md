@@ -16,7 +16,7 @@ Servidor DNS con [Pi-hole](https://pi-hole.net/) que bloquea anuncios, rastreado
 ## Cómo funciona
 
 ```mermaid
-flowchart LR
+flowchart TB
     A[Portátil / iPhone] -->|consulta DNS| B[Raspberry Pi<br/>Pi-hole]
     B -->|dominio de anuncios| C[0.0.0.0<br/>bloqueado]
     B -->|resto| D[DNS público<br/>1.1.1.1]
